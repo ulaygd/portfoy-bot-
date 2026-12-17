@@ -1,7 +1,14 @@
 {
   "cash": 100000,
   "positions": {},
-  "pending": {},
+  "pending": {
+    "4fd0e2ba": {
+      "sym": "THYAO",
+      "asset": "bist",
+      "amount": 8689.410277086872,
+      "created": "2026-12-17T15:04:05.578941"
+    }
+  },
   "last_update_id": 0,
   "history": []
 }
