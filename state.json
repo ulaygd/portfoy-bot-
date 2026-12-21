@@ -1,7 +1,26 @@
 {
   "cash": 100000,
   "positions": {},
-  "pending": {},
+  "pending": {
+    "2210f057": {
+      "sym": "ASELS",
+      "asset": "bist",
+      "amount": 9045.112731683346,
+      "created": "2026-12-21T12:53:57.159362"
+    },
+    "60b79565": {
+      "sym": "THYAO",
+      "asset": "bist",
+      "amount": 8322.907778437775,
+      "created": "2026-12-21T12:53:57.159362"
+    },
+    "9cbefdd5": {
+      "sym": "TUPRS",
+      "asset": "bist",
+      "amount": 7876.575387422733,
+      "created": "2026-12-21T12:53:57.159362"
+    }
+  },
   "last_update_id": 0,
   "history": []
 }
