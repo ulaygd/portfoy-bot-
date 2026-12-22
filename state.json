@@ -19,6 +19,12 @@
       "asset": "bist",
       "amount": 8385.058300531462,
       "created": "2026-12-22T12:41:16.920720"
+    },
+    "bc1bcb11": {
+      "sym": "BIMAS",
+      "asset": "bist",
+      "amount": 8209.841951850169,
+      "created": "2026-12-22T17:52:34.908983"
     }
   },
   "last_update_id": 0,
