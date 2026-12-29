@@ -1,20 +1,7 @@
 {
   "cash": 100000,
   "positions": {},
-  "pending": {
-    "b2bde610": {
-      "sym": "BIMAS",
-      "asset": "bist",
-      "amount": 8572.758192320458,
-      "created": "2026-12-28T13:36:54.191322"
-    },
-    "350e51ea": {
-      "sym": "THYAO",
-      "asset": "bist",
-      "amount": 8352.80684445576,
-      "created": "2026-12-28T13:36:54.191322"
-    }
-  },
+  "pending": {},
   "last_update_id": 0,
   "history": []
 }
