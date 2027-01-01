@@ -1,7 +1,26 @@
 {
   "cash": 100000,
   "positions": {},
-  "pending": {},
+  "pending": {
+    "a1aff41b": {
+      "sym": "THYAO",
+      "asset": "bist",
+      "amount": 11479.004863070395,
+      "created": "2027-01-01T13:28:12.687532"
+    },
+    "fb575279": {
+      "sym": "BIMAS",
+      "asset": "bist",
+      "amount": 8043.720073277009,
+      "created": "2027-01-01T13:28:12.687532"
+    },
+    "f570146e": {
+      "sym": "ETH",
+      "asset": "kripto",
+      "amount": 7942.698022429258,
+      "created": "2027-01-01T13:28:12.687532"
+    }
+  },
   "last_update_id": 0,
   "history": []
 }
